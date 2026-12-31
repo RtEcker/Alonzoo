@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+~$*
+.node/
+node_modules/
+web/dist/
