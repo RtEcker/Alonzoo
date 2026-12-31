@@ -2,6 +2,8 @@
 
 A virtual zoo run by a team of AI agents. Visitors chat with Artemis, the zoo guide, who passes each question to the right team member:
 
+![A visit to Alonzoo: showing the ticket, meeting the elephant family, buying a plush and a mug, and asking for a photo](docs/alonzoo.gif)
+
 | Agent | What it does |
 | --- | --- |
 | Zookeeper | Knows every animal at Alonzoo, and can tell you stories about them. |
