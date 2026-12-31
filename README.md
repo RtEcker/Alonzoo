@@ -7,7 +7,7 @@ A virtual zoo run by a team of AI agents. Visitors chat with Artemis, the zoo gu
 | Zookeeper | Knows every animal at Alonzoo, and can tell you stories about them. |
 | Zoologist | Will answer any scientific questions about animals. |
 | Photographer | Will show you a wildlife photo of your choosing. |
-| Salesperson | Knows the gift shop's products and stock, and records purchases (no real payments). |
+| Salesperson | Will help you browse the shop and make a purchase (no real payments). |
 
 The agents are built with [Deep Agents](https://github.com/langchain-ai/deepagents) and LangChain in `Alonzoo.ipynb`. The chat page uses React and shadcn/ui, with a small FastAPI server in between.
 
